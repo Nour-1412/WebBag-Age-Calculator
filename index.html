@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>حاسبة العمر الدقيقة | WebBag</title>
+
+<meta name="description" content="احسب عمرك بدقة بالسنوات والأشهر والأيام والساعات مجانًا.">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>حاسبة العمر الدقيقة</h1>
+
+<p class="subtitle">
+احسب عمرك بالسنوات والأشهر والأيام خلال ثوانٍ.
+</p>
+
+<label>تاريخ الميلاد</label>
+
+<input
+type="date"
+id="birthDate"
+>
+
+<button id="calculateBtn">
+احسب العمر
+</button>
+
+<div id="result" class="hidden">
+
+<div class="result-box">
+<span id="years">0</span>
+<p>سنة</p>
+</div>
+
+<div class="result-box">
+<span id="months">0</span>
+<p>شهر</p>
+</div>
+
+<div class="result-box">
+<span id="days">0</span>
+<p>يوم</p>
+</div>
+
+</div>
+
+<div id="details" class="hidden">
+
+<p>إجمالي الأيام: <strong id="totalDays"></strong></p>
+
+<p>إجمالي الساعات: <strong id="totalHours"></strong></p>
+
+<p>إجمالي الدقائق: <strong id="totalMinutes"></strong></p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+  </html>
